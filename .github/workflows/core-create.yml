@@ -105,7 +105,7 @@ jobs:
 
       - name: Deploy seed stack
         id: stack
-        uses: aws-actions/aws-cloudformation-github-deploy@1d685da2b68ca2573123a1dbdf23755b7d6fc9a4 # v2.5.0
+        uses: aws-actions/aws-cloudformation-github-deploy@9e73bd1fa0b5a22d185534aac5f416596a461e81 # v2.5.1
         with:
           name: ${{ env.STAGE }}
           template: aws/stacks/core.yaml
